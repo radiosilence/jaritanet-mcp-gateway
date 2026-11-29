@@ -103,7 +103,7 @@ new release's page fetches the new copy rather than a stale one.
 
 The look and the controls come from the kōan web kit,
 [`koan-kit-web`](https://github.com/radiosilence/koan/tree/main/koan-kit-web),
-which koan, slsk-mcp and jaritanet's auth pages share: its components write the
+which koan, séanced and jaritanet's auth pages share: its components write the
 markup, and its stylesheet, compiled from the crate's own source, draws it, so
 one version in `Cargo.lock` names both. `styles/app.css` holds only the
 gateway's cyan accent and a tone for a status the backend could not confirm.

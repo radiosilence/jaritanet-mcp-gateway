@@ -6,7 +6,7 @@ UI where a person signs in and manages those credentials. The README explains
 why the gateway exists and how it is deployed; this document describes how
 the code is put together, and the web UI in detail, since it follows the
 layout radiosilence's server-rendered apps share
-([slsk-mcp's ARCHITECTURE.md](https://github.com/radiosilence/slsk-mcp/blob/main/ARCHITECTURE.md)
+([séanced's ARCHITECTURE.md](https://github.com/radiosilence/seanced/blob/main/ARCHITECTURE.md)
 is the reference).
 
 ## The service
@@ -84,7 +84,7 @@ cookies cleared.
 
 ### No live stream
 
-Unlike slsk-mcp, no page holds a stream open. Nothing on the dashboard changes
+Unlike séanced, no page holds a stream open. Nothing on the dashboard changes
 except by the person's own action, whose answer redraws what it changed, and
 the gateway runs as several replicas, where a stream on one would not hear an
 answer fetched by another. What only a backend knows is a region the page
