@@ -1,0 +1,1 @@
+- **koan-kit-web 0.11.2.** Fields, selects and buttons share one height, so the copy fields' buttons line up with their boxes and the primary submit button no longer stands taller than the fields above it.
